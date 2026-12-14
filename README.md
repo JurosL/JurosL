@@ -64,9 +64,9 @@ I care about **reproducible infrastructure, secure defaults and clear documentat
 
 | Project | What it does | Stack |
 |---|---|---|
+| [**jenkins-k8s**](https://github.com/JurosL/jenkins-k8s) | Jenkins on Kubernetes the GitOps way: official Helm chart + JCasC, deployed by Argo CD with self-heal, Pod Security `restricted`, CI validation, documented ADRs | Kubernetes · Helm · Argo CD · GitHub Actions |
 | [**db-backup-s3**](https://github.com/JurosL/db-backup-s3) | Automated MySQL backups — full & incremental, local storage + offsite copy to Amazon S3, automatic retention purge | Bash · MySQL · AWS S3 · cron |
 | [**sftp**](https://github.com/JurosL/sftp) | One-shot provisioning of a hardened SFTP server on Linux (chroot users, secure sshd configuration) | Bash · OpenSSH · Linux |
-| [**jenkins-k8s**](https://github.com/JurosL/jenkins-k8s) | Jenkins deployed on Kubernetes with declarative manifests (Deployment + Service) | Kubernetes · Jenkins · YAML |
 | [**docker-elk**](https://github.com/JurosL/docker-elk) | Local centralized logging lab: an Apache container ships its logs over GELF to Logstash → Elasticsearch → Kibana | Docker Compose · ELK · GELF |
 
 ---
