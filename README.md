@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:326CE5&height=170&section=header&text=Juros%20Louya&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=DevOps%20%26%20Cloud%20Infrastructure%20Engineer&descAlignY=58&descSize=18" width="100%" alt="Juros Louya - DevOps & Cloud Infrastructure Engineer"/>
+<img src="./assets/header.svg" width="100%" alt="Juros Louya - DevOps & Cloud Infrastructure Engineer"/>
 
 <div align="center">
 
